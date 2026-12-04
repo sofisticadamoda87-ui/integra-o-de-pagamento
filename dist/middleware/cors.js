@@ -7,7 +7,7 @@ exports.corsMiddleware = void 0;
 // src/middleware/cors.ts
 const cors_1 = __importDefault(require("cors"));
 const allowedOrigins = [
-    'http://localhost:5173',
+    'https://sofisticadamoda.com.br',
 ];
 exports.corsMiddleware = (0, cors_1.default)({
     origin: (origin, callback) => {
